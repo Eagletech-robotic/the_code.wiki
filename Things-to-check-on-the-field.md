@@ -14,11 +14,11 @@
 
 ## TODO
 
-- [ ] FPS -> 6-7
-- [ ] v_max: 1.5 -> 1.4
+- [x] FPS -> 6-7
+- [x] v_max: 1.5 -> 1.3
 - [ ] Bug camera positioning (throw bad positions)
 - [ ] Reduce eagle packet size
-- [ ] Theta from camera overwrites the robot (if rotation span < 2°)
+- [x] Theta from camera overwrites the robot (if rotation span < 2°)
 - [ ] Measure the rotation span over 250ms instead of 1s
-- [ ] Use Thibault's PC
+- [x] Use Thibault's PC
 - [ ] Stop on lost connection (PR #46)
