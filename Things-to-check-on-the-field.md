@@ -5,3 +5,8 @@
 - [ ] Just cross the backstage line (target y = 1.60m instead of 1.85m) (PR #37)
 - [ ] Rotate just before releasing bleacher
 - [ ] Move backward after picking up a bleacher (PR #32)
+
+
+## 29
+
+[] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
