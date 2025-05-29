@@ -10,8 +10,8 @@
 ## 29/5
 
 - [ ] Assume the opponent robot is out of the field if it's not detected for 10 consecutive frames (PR #43)
+- [ ] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
 
 ## TODO
 
-- [ ] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
 - [ ] Put an obstacle in front of the opponent, if its direction can be determined
