@@ -7,6 +7,10 @@
 - [ ] Move backward after picking up a bleacher (PR #32)
 
 
-## 29
+## 29/5
+
+- [ ] Assume the opponent robot is out of the field if it's not detected for 10 consecutive frames (PR #43)
+
+## TODO
 
 [] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
