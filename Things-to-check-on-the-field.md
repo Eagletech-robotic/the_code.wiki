@@ -14,3 +14,4 @@
 ## TODO
 
 - [ ] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
+- [ ] Put an obstacle in front of the opponent, if its direction can be determined
