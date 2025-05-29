@@ -14,4 +14,11 @@
 
 ## TODO
 
-- [ ] Put an obstacle in front of the opponent, if its direction can be determined
+- [ ] FPS -> 6-7
+- [ ] v_max: 1.5 -> 1.4
+- [ ] Bug camera positioning (throw bad positions)
+- [ ] Reduce eagle packet size
+- [ ] Theta from camera overwrites the robot (if rotation span < 2°)
+- [ ] Measure the rotation span over 250ms instead of 1s
+- [ ] Use Thibault's PC
+- [ ] Stop on lost connection (PR #46)
