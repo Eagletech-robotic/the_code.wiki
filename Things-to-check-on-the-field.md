@@ -13,4 +13,4 @@
 
 ## TODO
 
-[] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
+- [ ] Ne pas s'arrêter si le robot n'est pas en direction de l'adversaire
