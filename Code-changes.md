@@ -44,3 +44,4 @@
 - [x] Use 2 slots instead of 3 on large building areas
 - [x] After releasing a bleacher, wait for shovel retraction before moving backward
 - [x] Wait for camera positioning for 1s in front of bleacher before grabbing it
+- [x] Move forward for 0.5s after picking up a bleacher
