@@ -40,5 +40,7 @@
 - [x] Move backstage waypoint 7cm away
 - [ ] Fix hold 500ms on start
 - [x] More precise rotation when dropping bleachers and at backstage wait point.
-- [x] Push bleachers 2cm more after pickup.
 - [x] Extend shovel 0.105 -> 0.130
+- [x] Use 2 slots instead of 3 on large building areas
+- [x] After releasing a bleacher, wait for shovel retraction before moving backward
+- [x] Wait for camera positioning for 1s in front of bleacher before grabbing it
