@@ -37,7 +37,8 @@
 - [x] Revert strict avoidance of infinite zone (shaky robot)
 - [x] Don't update robot position more than once per second (shaky robot)
 - [x] Stay on our side of the field
-- [x] Move backstage waypoint 5cm away
+- [x] Move backstage waypoint 7cm away
 - [ ] Fix hold 500ms on start
 - [x] More precise rotation when dropping bleachers and at backstage wait point.
 - [x] Push bleachers 2cm more after pickup.
+- [x] Extend shovel 0.105 -> 0.130
