@@ -30,4 +30,5 @@
 - [x] Obstacles use rectangles with bevels instead of rounded corners
 - [x] Debounced is_safe status
 - [x] Increase safe distance 0.43m -> 0.45m 
+- [x] Carefully avoid infinite zones
 
