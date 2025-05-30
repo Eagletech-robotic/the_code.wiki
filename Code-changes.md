@@ -32,3 +32,10 @@
 - [x] Increase safe distance 0.43m -> 0.45m 
 - [x] Carefully avoid infinite zones
 
+## 30/5 - before match 5
+
+- [x] Revert strict avoidance of infinite zone (shaky robot)
+- [x] Don't update robot position more than once per second (shaky robot)
+- [x] Stay on our side of the field
+- [x] Move backstage waypoint 5cm away
+- [x] Fix hold 500ms on start
