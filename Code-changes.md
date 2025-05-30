@@ -26,5 +26,8 @@
 
 ## 30/5 - before match 4
 
-- [x] Go to backstage at 83 instead of 85s, with no min rotation radius
-- [ ] Obstacles use rectangles with bevels instead of rounded corners
+- [x] Go to backstage at 81 instead of 85s, with no min rotation radius
+- [x] Obstacles use rectangles with bevels instead of rounded corners
+- [x] Debounced is_safe status
+- [x] Increase safe distance 0.43m -> 0.45m 
+
