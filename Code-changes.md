@@ -38,4 +38,4 @@
 - [x] Don't update robot position more than once per second (shaky robot)
 - [x] Stay on our side of the field
 - [x] Move backstage waypoint 5cm away
-- [x] Fix hold 500ms on start
+- [ ] Fix hold 500ms on start
