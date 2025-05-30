@@ -39,3 +39,5 @@
 - [x] Stay on our side of the field
 - [x] Move backstage waypoint 5cm away
 - [ ] Fix hold 500ms on start
+- [x] More precise rotation when dropping bleachers and at backstage wait point.
+- [x] Push bleachers 2cm more after pickup.
